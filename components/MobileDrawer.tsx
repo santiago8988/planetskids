@@ -51,7 +51,7 @@ export function MobileDrawer() {
       </button>
 
       {open && (
-        <div className="fixed inset-0 z-50 bg-cream/95 backdrop-blur-md lg:hidden flex flex-col">
+        <div className="fixed inset-0 z-[60] bg-cream lg:hidden flex flex-col">
           <div className="flex items-center justify-between px-6 py-5">
             <span className="font-display font-semibold text-lg">Menú</span>
             <button
