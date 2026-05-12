@@ -35,7 +35,7 @@ export default function NosotrosPage() {
           title={
             <>
               Empezá tu fiesta{" "}
-              <span className="accent-gradient">hoy mismo.</span>
+              <span className="accent-light">hoy mismo.</span>
             </>
           }
           lead="Te respondemos rápido por WhatsApp. Contanos qué imaginás y armamos algo único para vos."

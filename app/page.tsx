@@ -22,7 +22,7 @@ export default function HomePage() {
           title={
             <>
               ¿Listos para festejar{" "}
-              <span className="accent-gradient">con nosotros?</span>
+              <span className="accent-light">con nosotros?</span>
             </>
           }
           lead="Contanos qué evento estás planeando y armamos juntos la fiesta perfecta. Respondemos rápido por WhatsApp 💬"
